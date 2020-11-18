@@ -2,6 +2,15 @@
 
 ## Table of contents
 
+* [Introduction](#introduction)
+* [Runtime API](#runtime-api)
+  * [getOS() function](#getos-function)
+  * [getTargetOS() function](#gettargetos-function)
+  * [is32Bit() function](#is32bit-function)
+  * [is64Bit() function](#is64bit-function)
+  * [OS Enum](#os-enum)
+* [Definitions](#definitions)
+
 ## Introduction
 Detective can also detect the OS you are running on. OS is deduced at compile-time. 
 Anyway the [Runtime API](#runtime-api) should be preferred to the macro based one ([Definitions](#definitions) section).
@@ -53,26 +62,59 @@ Checks if you are running on a 64Bit device.
 ### OS Enum
 The OS Enum represents all the supported OS.
 
-### Unknown
+#### Unknown
 > OS cannot be deduced.
 
-### Android
+#### Android
 > Android OS.
 
-### Apple
+#### Apple
 > Generic Apple OS.
 
-### BSD
+#### BSD
 > BSD OS.
 
-### FreeBSD
+#### FreeBSD
 > FreeBSD OS.
 
-### IOS
+#### IOS
 > Apple iOS.
 
-### IPhoneSimulator
+#### IPhoneSimulator
 > Apple iPhone Simulator.
+
+#### Linux
+> Linux Distribution.
+
+#### MacOS
+> Mac OS.
+
+#### Minix
+> Minix OS.
+
+#### MSDOS
+> MSDOS.
+
+#### NetBSD
+> NetBSD OS.
+
+#### QNX
+> QNX OS.
+
+#### OS2
+> OS2 OS.
+
+#### Windows
+> Microsoft Windows OS.
+
+#### WindowsCE
+> Microsoft Windows CE kernel.
+
+#### Unix
+> Unix OS.
+
+#### VxWorks
+> VxWorks OS.
 
 ## Definitions
 
