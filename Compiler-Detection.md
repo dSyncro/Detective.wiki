@@ -4,6 +4,8 @@
 
 * [Introduction](#introduction)
 * [Runtime API](#runtime-api)
+  * [getCompiler() function](#getcompiler-function)
+  * [getCompilerVersion() function](#getcompilerversion-function)
   * [Compiler Enum](#compiler-enum)
 * [Definitions](#definitions)
 * [Notes](#notes)
