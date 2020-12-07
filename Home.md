@@ -1,3 +1,8 @@
-## Welcome to the Detective wiki!
-
+## Welcome to Detective wiki!
 Here you will find all the information needed to use Detective.
+
+## Table of contents
+* [Compiler Detection](https://github.com/dSyncro/Detective/wiki/Compiler-Detection)
+* [Customization Flags](https://github.com/dSyncro/Detective/wiki/Customization-Flags)
+* [Function Identification](https://github.com/dSyncro/Detective/wiki/Function-Identification)
+* [OS Detection](https://github.com/dSyncro/Detective/wiki/OS-Detection)
